@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Surgiimax surgical and dental instrument portfolio, OEM sourcing and private-label inquiry.">
+<title>Surgiimax | Surgical Instruments</title>
+<style>
+:root{--navy:#102b46;--blue:#1769aa;--cyan:#35b7c8;--ink:#172a3a;--muted:#627384;--light:#f4f8fb;--white:#fff;--line:#e3ebf1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:white}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:16px}.logo{font-size:24px;font-weight:900;letter-spacing:1px;color:var(--navy)}.logo span{color:var(--cyan)}nav{display:flex;gap:20px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:white;padding:12px 19px;border-radius:9px;font-weight:700;border:0;cursor:pointer}.btn.secondary{background:white;color:var(--navy);border:1px solid #cddce8}.btn:hover{filter:brightness(.95)}
+.hero{background:linear-gradient(120deg,#0e2a45,#15567d);color:white;padding:76px 0 65px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}.eyebrow{color:#80d9e4;text-transform:uppercase;font-weight:800;letter-spacing:2px;font-size:13px}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.12;margin:14px 0}.hero p{color:#d9e8f2;font-size:18px;max-width:590px}.hero-art{border:1px solid #ffffff35;border-radius:24px;background:linear-gradient(135deg,#ffffff14,#ffffff06);padding:25px;text-align:center}.hero-art img{width:100%;height:330px;object-fit:cover;border-radius:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.hero .secondary{background:transparent;color:white;border-color:#ffffff70}
+section{padding:65px 0}.section-head{text-align:center;max-width:740px;margin:0 auto 35px}.section-head h2{font-size:34px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted)}.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cat{border:1px solid var(--line);border-radius:16px;padding:22px;background:white;transition:.2s}.cat:hover{box-shadow:0 10px 28px #12324a12;transform:translateY(-3px)}.cat h3{margin:0 0 7px;color:var(--navy)}.cat p{margin:0;color:var(--muted);font-size:14px}.cat .symbol{font-size:28px;margin-bottom:10px}
+.products{background:var(--light)}.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:26px}.filter{border:1px solid #cbd9e4;background:white;color:var(--navy);padding:9px 13px;border-radius:99px;cursor:pointer;font-weight:700;font-size:13px}.filter.active{background:var(--navy);color:white;border-color:var(--navy)}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}.product img{width:100%;height:210px;object-fit:cover;background:#eaf0f4}.product-body{padding:16px}.product h3{font-size:17px;color:var(--navy);margin:0 0 5px}.product p{font-size:14px;color:var(--muted);margin:0 0 14px}.product .btn{padding:10px 14px;font-size:13px;width:100%}.hidden{display:none!important}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.feature img{width:100%;height:350px;object-fit:cover;border-radius:20px}.feature h2{font-size:34px;color:var(--navy);line-height:1.2}.feature p{color:var(--muted)}.checks{padding:0;list-style:none}.checks li{padding:8px 0}.checks li:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:10px}
+.about{background:var(--light)}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.about h2{font-size:34px;color:var(--navy)}.about p{color:var(--muted)}.about-card{background:white;padding:26px;border:1px solid var(--line);border-radius:18px}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px}.contact-info{background:var(--navy);color:white;border-radius:18px;padding:30px}.contact-info p{color:#d7e5ef}.form{border:1px solid var(--line);padding:25px;border-radius:18px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form label{font-weight:700;font-size:13px}.form input,.form textarea,.form select{width:100%;padding:12px;margin-top:5px;border:1px solid #cdd9e2;border-radius:8px;font:inherit}.form textarea{min-height:110px;resize:vertical}.full{grid-column:1/-1}.small{font-size:12px;color:var(--muted)}footer{background:#091e31;color:#d8e6ef;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:#80d9e4}.wa{position:fixed;bottom:20px;right:20px;background:#168c55;color:white;border-radius:50px;padding:14px 18px;font-weight:800;box-shadow:0 8px 25px #0003;z-index:9}
+@media(max-width:800px){nav{gap:10px;font-size:12px}nav .hide{display:none}.hero-grid,.feature,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:50px 0}.hero-art img{height:240px}.categories,.product-grid{grid-template-columns:repeat(2,1fr)}.feature img{height:260px}}
+@media(max-width:560px){.nav{flex-wrap:wrap}.logo{font-size:20px}nav{width:100%;justify-content:space-between}.categories,.product-grid,.form-grid{grid-template-columns:1fr}.section-head h2,.feature h2,.about h2{font-size:28px}.hero h1{font-size:38px}.hero-art{padding:15px}.form{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#home">SURGIIMAX<span>.</span></a><nav><a href="#home">Home</a><a href="#products">Products</a><a href="#oem">OEM & Private Label</a><a class="hide" href="#about">About</a><a href="#contact">Contact</a><a class="btn" href="#contact">Request Quote</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Surgical & Dental Instrument Portfolio</div><h1>Precision Surgical Instruments for Global Business</h1><p>Explore our instrument portfolio and connect with Surgiimax for product inquiries, OEM sourcing and private-label opportunities.</p><div class="hero-actions"><a class="btn" href="#products">Explore Products</a><a class="btn secondary" href="#contact">Request a Quote</a></div></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1000&q=85" alt="Medical instruments"></div></div></section>
+<section id="categories"><div class="wrap"><div class="section-head"><div class="eyebrow">Our Portfolio</div><h2>Explore Instrument Categories</h2><p>Browse our selected surgical and dental instrument categories. Contact us for availability, specifications and quotation.</p></div><div class="categories">
+<div class="cat"><div class="symbol">✂</div><h3>Surgical Scissors</h3><p>Mayo, Metzenbaum, bandage and specialty scissors.</p></div><div class="cat"><div class="symbol">⚕</div><h3>Hemostatic Forceps</h3><p>Mosquito, Crile, Kelly, Pean and Kocher patterns.</p></div><div class="cat"><div class="symbol">✣</div><h3>Tissue & Dressing Forceps</h3><p>Adson, dressing, Allis and Babcock patterns.</p></div><div class="cat"><div class="symbol">⌁</div><h3>Needle Holders</h3><p>Mayo-Hegar, Olsen-Hegar and Mathieu styles.</p></div><div class="cat"><div class="symbol">↔</div><h3>Retractors</h3><p>Senn-Miller, Farabeuf and Langenbeck styles.</p></div><div class="cat"><div class="symbol">◇</div><h3>Towel Clamps</h3><p>Backhaus and non-perforating clamp styles.</p></div><div class="cat"><div class="symbol">⚒</div><h3>General Surgical</h3><p>Scalpel handles, probes and directors.</p></div><div class="cat"><div class="symbol">▱</div><h3>Trays & Accessories</h3><p>Stainless-steel trays, basins and accessories.</p></div><div class="cat"><div class="symbol">☼</div><h3>Dental Instruments</h3><p>Examination instruments, elevators and extraction patterns.</p></div>
+</div></div></section>
+<section class="products" id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">Product Catalog</div><h2>Featured Instruments</h2><p>Product illustrations are representative. Request exact specifications, options and availability.</p></div><div class="filters" id="filters"></div><div class="product-grid" id="productGrid"></div></div></section>
+<section id="oem"><div class="wrap feature"><img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" alt="Medical supplies"><div><div class="eyebrow">Business Solutions</div><h2>OEM & Private Label Opportunities</h2><p>We welcome inquiries from distributors, wholesalers, medical suppliers and business partners seeking instrument sourcing, branding and private-label arrangements.</p><ul class="checks"><li>Product sourcing and inquiry coordination</li><li>Private-label and branding discussions</li><li>Packaging customization inquiries</li><li>Product selection and quotation support</li></ul><a class="btn" href="#contact">Discuss Your Requirements</a></div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div><div class="eyebrow">About Surgiimax</div><h2>Connecting Buyers with Instrument Solutions</h2><p>Surgiimax is a Sialkot, Pakistan-based surgical and dental instrument business developing an international B2B portfolio. We work on sourcing and OEM/private-label arrangements with production partners, subject to product availability, specifications and applicable requirements.</p><p>Our goal is to build dependable business relationships through clear communication, product information and responsive quotation support.</p></div><div class="about-card"><h3>Our Mission</h3><p>To support international buyers with access to surgical and dental instrument options, transparent inquiry handling and business-focused service.</p><h3>Who We Connect With</h3><p>Importers · Distributors · Wholesalers · Medical suppliers · Private-label businesses</p></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Let's Connect</div><h2>Request a Quotation</h2><p>Send your product requirements. We will follow up to discuss details and quotation.</p></div><div class="contact-grid"><div class="contact-info"><h2>Contact Surgiimax</h2><p>For product inquiries, OEM/private-label discussions and quotation requests, use the form or contact details below.</p><p><strong>Email:</strong><br><span id="emailText">[Add your business email]</span></p><p><strong>WhatsApp:</strong><br><span id="phoneText">[Add your WhatsApp number]</span></p><p><strong>Location:</strong><br>Sialkot, Pakistan</p><p class="small">Replace the placeholder contact details before publishing to buyers.</p></div><form class="form" id="quoteForm"><div class="form-grid"><div><label>Name</label><input name="name" required placeholder="Your name"></div><div><label>Company</label><input name="company" placeholder="Company name"></div><div><label>Country</label><input name="country" placeholder="Country" required></div><div><label>Email</label><input name="email" type="email" placeholder="Email address" required></div><div><label>WhatsApp</label><input name="phone" placeholder="WhatsApp number"></div><div><label>Product</label><input name="product" placeholder="Product name"></div><div><label>Quantity</label><input name="quantity" placeholder="Required quantity"></div><div class="full"><label>Message</label><textarea name="message" placeholder="Specifications, requirements or questions"></textarea></div><div class="full"><button class="btn" type="submit">Prepare Inquiry Email</button><p class="small">This form opens your email app with the inquiry drafted. An email address must be configured to receive it.</p></div></div></form></div></div></section>
+</main><footer><div class="wrap foot"><div><strong>SURGIIMAX</strong><br><span class="small">Surgical & Dental Instruments · Sialkot, Pakistan</span></div><div>© <span id="year"></span> Surgiimax. All rights reserved.</div><div><a href="#home">Back to top ↑</a></div></div></footer>
+<a class="wa" id="waLink" href="#" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+const CONTACT_EMAIL="YOUR_EMAIL_HERE";
+const WHATSAPP_NUMBER="YOUR_WHATSAPP_NUMBER_HERE"; // international digits only, e.g. 923001234567
+document.getElementById('year').textContent=new Date().getFullYear();
+if(CONTACT_EMAIL!=="YOUR_EMAIL_HERE"){document.getElementById('emailText').textContent=CONTACT_EMAIL;}
+if(WHATSAPP_NUMBER!=="YOUR_WHATSAPP_NUMBER_HERE"){document.getElementById('phoneText').textContent="+"+WHATSAPP_NUMBER;document.getElementById('waLink').href="https://wa.me/"+WHATSAPP_NUMBER;}else{document.getElementById('waLink').href="#contact";}
+const items=[
+["Surgical Scissors","Mayo Scissors (Straight & Curved)","Instrument pattern inquiry; confirm exact specifications and finish."],
+["Surgical Scissors","Metzenbaum Scissors (Straight & Curved)","Instrument pattern inquiry; confirm exact specifications and finish."],
+["Surgical Scissors","Lister Bandage Scissors","Instrument pattern inquiry; confirm exact specifications and finish."],
+["Surgical Scissors","Operating Scissors","Sharp/sharp, sharp/blunt and blunt/blunt options."],
+["Surgical Scissors","Potts-Smith / Tenotomy Scissors","Instrument pattern inquiry; confirm exact specifications."],
+["Hemostatic Forceps","Halsted Mosquito (Straight & Curved)","Straight and curved pattern inquiry."],
+["Hemostatic Forceps","Crile (Straight & Curved)","Straight and curved pattern inquiry."],
+["Hemostatic Forceps","Kelly (Straight & Curved)","Straight and curved pattern inquiry."],
+["Hemostatic Forceps","Rochester-Pean","Instrument pattern inquiry."],
+["Hemostatic Forceps","Kocher (Straight & Curved)","Straight and curved pattern inquiry."],
+["Tissue & Dressing Forceps","Adson Tissue Forceps (1×2 Teeth)","Instrument pattern inquiry."],
+["Tissue & Dressing Forceps","Adson Dressing Forceps","Serrated/plain options."],
+["Tissue & Dressing Forceps","Standard Thumb Dressing Forceps","Instrument pattern inquiry."],
+["Tissue & Dressing Forceps","Allis Tissue Forceps","Instrument pattern inquiry."],
+["Tissue & Dressing Forceps","Babcock Tissue Forceps","Instrument pattern inquiry."],
+["Needle Holders","Mayo-Hegar Needle Holder","Instrument pattern inquiry."],
+["Needle Holders","Olsen-Hegar Needle Holder","Instrument pattern inquiry."],
+["Needle Holders","Mathieu Needle Holder","Instrument pattern inquiry."],
+["Retractors","Senn-Miller (Double-Ended)","Instrument pattern inquiry."],
+["Retractors","Farabeuf Retractor","Instrument pattern inquiry."],
+["Retractors","Langenbeck Retractor","Instrument pattern inquiry."],
+["Towel Clamps","Backhaus Towel Clamp","Instrument pattern inquiry."],
+["Towel Clamps","Lorna / Non-Perforating Clamp","Instrument pattern inquiry."],
+["General Surgical","Scalpel Handle No. 3","Instrument pattern inquiry."],
+["General Surgical","Scalpel Handle No. 4","Instrument pattern inquiry."],
+["General Surgical","Grooved Director & Probe","Instrument pattern inquiry."],
+["General Surgical","Surgical Probe","Instrument pattern inquiry."],
+["Trays & Accessories","Kidney Tray / Emesis Basin","Instrument pattern inquiry."],
+["Trays & Accessories","Instrument Tray with Lid","Instrument pattern inquiry."],
+["Dental Instruments","Dental Mirror","Dental instrument inquiry."],
+["Dental Instruments","Dental Explorer","Dental instrument inquiry."],
+["Dental Instruments","College Tweezers","Dental instrument inquiry."],
+["Dental Instruments","Universal Extraction Forceps (Upper & Lower)","Dental instrument inquiry."],
+["Dental Instruments","Molar Extraction Forceps (Upper & Lower)","Dental instrument inquiry."],
+["Dental Instruments","Straight Dental Elevator","Dental instrument inquiry."],
+["Dental Instruments","Cryer Right Elevator","Dental instrument inquiry."],
+["Dental Instruments","Cryer Left Elevator","Dental instrument inquiry."],
+["Dental Instruments","Coupland Elevator","Dental instrument inquiry."],
+["Dental Instruments","Dental Root Elevator","Dental instrument inquiry."],
+["Dental Instruments","Dental Periosteal Elevator","Dental instrument inquiry."]
+];
+const grid=document.getElementById('productGrid'), filters=document.getElementById('filters');
+const cats=["All Products",...new Set(items.map(x=>x[0]))];
+cats.forEach((c,i)=>{const b=document.createElement('button');b.className='filter'+(i===0?' active':'');b.textContent=c;b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');render(c)};filters.appendChild(b)});
+function render(category="All Products"){grid.innerHTML="";items.filter(x=>category==="All Products"||x[0]===category).forEach(x=>{const card=document.createElement('article');card.className='product';card.innerHTML=`<img loading="lazy" src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=700&q=75" alt="Representative instrument image"><div class="product-body"><h3>${x[1]}</h3><p>${x[2]}</p><a class="btn" href="#contact" onclick="setProduct('${x[1].replace(/'/g,"")}')">Request a Quote</a></div>`;grid.appendChild(card)})}
+render();
+function setProduct(p){setTimeout(()=>{document.querySelector('[name=product]').value=p},100)}
+document.getElementById('quoteForm').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);const body=`Name: ${d.get('name')}%0D%0ACompany: ${d.get('company')}%0D%0ACountry: ${d.get('country')}%0D%0AEmail: ${d.get('email')}%0D%0AWhatsApp: ${d.get('phone')}%0D%0AProduct: ${d.get('product')}%0D%0AQuantity: ${d.get('quantity')}%0D%0AMessage: ${d.get('message')}`;if(CONTACT_EMAIL==="YOUR_EMAIL_HERE"){alert("Please configure your business email in the website code before using this form.");return;}location.href=`mailto:${CONTACT_EMAIL}?subject=Surgiimax%20Product%20Inquiry&body=${body}`});
+</script>
+</body>
+</html>
